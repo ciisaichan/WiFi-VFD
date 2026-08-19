@@ -1,5 +1,7 @@
+
+
 # WiFi-VFD
-开源的ESP8266驱动VFD屏电路，支持BiliBili粉丝数、时间、温度、湿度
+开源的ESP8266驱动VFD屏电路，支持Bilibili粉丝数、时间、温度、湿度
 
 ### 视频
 <https://www.bilibili.com/video/BV1Lp4y1t7u1>
